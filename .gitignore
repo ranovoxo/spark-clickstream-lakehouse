@@ -1,0 +1,30 @@
+# Checkpoint directories
+lake/
+**/_chk/
+**/.checkpoint/
+
+# Local data (if you keep only sample files in GitHub, ignore the rest)
+data/raw_logs/*.json
+data/stream_in/*.json    
+data/users.csv
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter notebooks checkpoints
+*.ipynb_checkpoints
+
+# Virtualenvs
+.venv/
+.env/
+
+# OS-specific
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+ important-notes.txt
